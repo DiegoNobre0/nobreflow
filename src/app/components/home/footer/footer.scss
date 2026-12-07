@@ -57,8 +57,19 @@ footer {
     color: var(--orange);
 }
 
+.footer-legal {
+    text-align: center;
+    line-height: 1.5;
+}
+
 .footer-copy {
     font-size: .78rem;
+}
+
+.footer-company {
+    margin-top: 6px;
+    font-size: .75rem;
+    opacity: .85;
 }
 
 @media (max-width: 900px) {
